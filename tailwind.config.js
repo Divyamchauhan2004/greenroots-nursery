@@ -1,0 +1,101 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    './pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        forest: {
+          50:  '#f0f7ee',
+          100: '#dcefd8',
+          200: '#b9dfb1',
+          300: '#8dc982',
+          400: '#62b054',
+          500: '#3d9130',
+          600: '#2d7323',
+          700: '#235a1b',
+          800: '#1b4716',
+          900: '#0f2a0c',
+          950: '#071506',
+        },
+        earth: {
+          50:  '#fdf8f0',
+          100: '#faecd8',
+          200: '#f4d5a8',
+          300: '#ecb96e',
+          400: '#e49a3a',
+          500: '#d67e1c',
+          600: '#bc6214',
+          700: '#9b4a13',
+          800: '#7e3c15',
+          900: '#673314',
+          950: '#3a1908',
+        },
+        sage: {
+          50:  '#f4f7f0',
+          100: '#e3ecda',
+          200: '#c8d9b8',
+          300: '#a3bf8d',
+          400: '#7ea366',
+          500: '#5f8647',
+          600: '#496a37',
+          700: '#3a542c',
+          800: '#2f4425',
+          900: '#27391f',
+          950: '#121e0e',
+        },
+        cream: {
+          50:  '#fefdf8',
+          100: '#fdf9ec',
+          200: '#faf0ce',
+          300: '#f5e2a4',
+          400: '#edcc6e',
+          500: '#e4b540',
+          600: '#d49a20',
+          700: '#b27c18',
+          800: '#8f6319',
+          900: '#76521a',
+          950: '#432d0b',
+        },
+      },
+      fontFamily: {
+        display: ['Playfair Display', 'Georgia', 'serif'],
+        sans: ['DM Sans', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
+      backgroundImage: {
+        'leaf-pattern': "url('/images/leaf-pattern.svg')",
+        'hero-gradient': 'linear-gradient(135deg, #0f2a0c 0%, #235a1b 40%, #3d9130 100%)',
+      },
+      animation: {
+        'float': 'float 6s ease-in-out infinite',
+        'slide-up': 'slideUp 0.6s ease-out forwards',
+        'fade-in': 'fadeIn 0.8s ease-out forwards',
+        'leaf-sway': 'leafSway 3s ease-in-out infinite',
+      },
+      keyframes: {
+        float: {
+          '0%, 100%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-20px)' },
+        },
+        slideUp: {
+          from: { opacity: '0', transform: 'translateY(30px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeIn: {
+          from: { opacity: '0' },
+          to: { opacity: '1' },
+        },
+        leafSway: {
+          '0%, 100%': { transform: 'rotate(-5deg)' },
+          '50%': { transform: 'rotate(5deg)' },
+        },
+      },
+    },
+  },
+  plugins: [],
+}
